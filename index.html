@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <title>ShowTrackr</title>
-<link rel="stylesheet" href="/css/style.css">
+<link rel="stylesheet" href="css/style.css">
 </head>
 
 <body>
@@ -24,130 +24,125 @@
     </div>
 </header>
 
-
 <section class="alphabet">
-<a href="#">0-9</a>
-<a href="#">A</a>
-<a href="#">B</a>
-<a href="#">C</a>
-<a href="#">D</a>
-<a href="#">E</a>
-<a href="#">F</a>
-<a href="#">G</a>
-<a href="#">H</a>
-<a href="#">I</a>
-<a href="#">J</a>
-<a href="#">K</a>
-<a href="#">L</a>
-<a href="#">M</a>
-<a href="#">N</a>
-<a href="#">O</a>
-<a href="#">P</a>
-<a href="#">Q</a>
-<a href="#">R</a>
-<a href="#">S</a>
-<a href="#">T</a>
-<a href="#">U</a>
-<a href="#">V</a>
-<a href="#">W</a>
-<a href="#">X</a>
-<a href="#">Y</a>
-<a href="#">Z</a>
+<button onclick="alphabetFilter('0-9')">0-9</button>
+<button onclick="alphabetFilter('A')">A</button>
+<button onclick="alphabetFilter('B')">B</button>
+<button onclick="alphabetFilter('C')">C</button>
+<button onclick="alphabetFilter('D')">D</button>
+<button onclick="alphabetFilter('E')">E</button>
+<button onclick="alphabetFilter('F')">F</button>
+<button onclick="alphabetFilter('G')">G</button>
+<button onclick="alphabetFilter('H')">H</button>
+<button onclick="alphabetFilter('I')">I</button>
+<button onclick="alphabetFilter('J')">J</button>
+<button onclick="alphabetFilter('K')">K</button>
+<button onclick="alphabetFilter('L')">L</button>
+<button onclick="alphabetFilter('M')">M</button>
+<button onclick="alphabetFilter('N')">N</button>
+<button onclick="alphabetFilter('O')">O</button>
+<button onclick="alphabetFilter('P')">P</button>
+<button onclick="alphabetFilter('Q')">Q</button>
+<button onclick="alphabetFilter('R')">R</button>
+<button onclick="alphabetFilter('S')">S</button>
+<button onclick="alphabetFilter('T')">T</button>
+<button onclick="alphabetFilter('U')">U</button>
+<button onclick="alphabetFilter('V')">V</button>
+<button onclick="alphabetFilter('W')">W</button>
+<button onclick="alphabetFilter('X')">X</button>
+<button onclick="alphabetFilter('Y')">Y</button>
+<button onclick="alphabetFilter('Z')">Z</button>
 </section>
-
 
 <section class="categories">
-
-<button>Action</button>
-<button>Adventure</button>
-<button>Animation</button>
-<button>Children</button>
-<button>Comedy</button>
-<button>Crime</button>
-<button>Documentary</button>
-<button>Drama</button>
-<button>Family</button>
-<button>Fantasy</button>
-<button>Food</button>
-<button>Home and Garden</button>
-<button>Horror</button>
-<button>Mini-Series</button>
-<button>Mystery</button>
-<button>News</button>
-<button>Reality</button>
-<button>Romance</button>
-<button>Sci-Fi</button>
-<button>Sport</button>
-<button>Suspense</button>
-<button>Talk Show</button>
-<button>Thriller</button>
-<button>Travel</button>
-
+<button onclick="genreFilter('Action')">Action</button>
+<button onclick="genreFilter('Adventure')">Adventure</button>
+<button onclick="genreFilter('Animation')">Animation</button>
+<button onclick="genreFilter('Children')">Children</button>
+<button onclick="genreFilter('Comedy')">Comedy</button>
+<button onclick="genreFilter('Crime')">Crime</button>
+<button onclick="genreFilter('Documentary')">Documentary</button>
+<button onclick="genreFilter('Drama')">Drama</button>
+<button onclick="genreFilter('Family')">Family</button>
+<button onclick="genreFilter('Fantasy')">Fantasy</button>
+<button onclick="genreFilter('Food')">Food</button>
+<button onclick="genreFilter('Home and Garden')">Home and Garden</button>
+<button onclick="genreFilter('Horror')">Horror</button>
+<button onclick="genreFilter('Mini-Series')">Mini-Series</button>
+<button onclick="genreFilter('Mystery')">Mystery</button>
+<button onclick="genreFilter(News)">News</button>
+<button onclick="genreFilter('Reality')">Reality</button>
+<button onclick="genreFilter('Romance')">Romance</button>
+<button onclick="genreFilter('Sci-Fi')">Sci-Fi</button>
+<button onclick="genreFilter('Sport')">Sport</button>
+<button onclick="genreFilter('Suspense')">Suspense</button>
+<button onclick="genreFilter('Talk Show')">Talk Show</button>
+<button onclick="genreFilter('Thriller')">Thriller</button>
+<button onclick="genreFilter('Travel')">Travel</button>
 </section>
-
-
 
 <section class="shows">
 
 <div class="shows-header">
-<h3>TOP 12 SHOWS</h3>
+<h3>TOP SHOWS</h3>
 <input type="text" id="search" placeholder="Search...">
 </div>
 
 <div class="show-grid">
 
-<div class="card">
-<a href="detail.html"><img src="/assets/game of thrones.jpg"></a>
+<div class="card" data-name="Game of Thrones" data-genre="Action">
+    <a href="detail.html">
+<img src="assets/game of thrones.jpg"></a>
 <h4>Game of Thrones</h4>
 <p>Episodes: 84</p>
 </div>
 
-<div class="card">
-<img src="/assets/breaking bad.jpg">
+<div class="card" data-name="Breaking Bad" data-genre="Drama">
+<img src="assets/breaking bad.jpg">
 <h4>Breaking Bad</h4>
 <p>Episodes: 79</p>
 </div>
 
-<div class="card">
-<img src="/assets/dexter.jpg">
+<div class="card" data-name="Dexter" data-genre="Crime">
+<img src="assets/dexter.jpg">
 <h4>Dexter</h4>
 <p>Episodes: 125</p>
 </div>
 
-<div class="card">
-<img src="/assets/himym2.webp">
+<div class="card" data-name="How I Met Your Mother" data-genre="Comedy">
+<img src="assets/himym2.webp">
 <h4>How I Met Your Mother</h4>
 <p>Episodes: 219</p>
 </div>
 
-<div class="card">
-<img src="/assets/harry potter2.jpg">
+<div class="card" data-name="Harry Potter" data-genre="Fantasy">
+<img src="assets/harry potter2.jpg">
 <h4>Harry Potter</h4>
 <p>Episodes: 8</p>
 </div>
 
-<div class="card">
+<div class="card" data-name="Titanic" data-genre="Romance">
 <img src="assets/titanic.png">
 <h4>Titanic</h4>
 <p>Episodes: 1</p>
 </div>
 
-<div class="card">
+<div class="card" data-name="Sita Ramam" data-genre="Romance">
 <img src="assets/sitaramam.jpg">
 <h4>Sita Ramam</h4>
 <p>Episodes: 1</p>
 </div>
 
-<div class="card">
+<div class="card" data-name="Thalapathy" data-genre="Action">
 <img src="assets/thalapathy.jpg">
 <h4>Thalapathy</h4>
 <p>Episodes: 1</p>
 </div>
 
-
 </div>
-
 </section>
+
+<script src="js/home.js"></script>
 
 </body>
 </html>
