@@ -1,34 +1,44 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <title>Add TV Show</title>
-    <link rel="stylesheet" href="/css/style.css" />
-  </head>
-  <body>
-    <header class="topbar">
-      <div class="left-nav">
-        <div class="logo">ShowTrackr</div>
+<head>
+  <meta charset="UTF-8">
+  <title>Add TV Show</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
 
-        <ul class="nav-links">
-          <li><a href="index.html">Home</a></li>
-          <li><a href="add.html">Add</a></li>
-        </ul>
-      </div>
+<body>
 
-      <div class="auth-links">
-        <a href="login.html">Login</a>
-        <a href="signup.html">Sign up</a>
-      </div>
-    </header>
+<header class="topbar">
+  <div class="left-nav">
+    <div class="logo">ShowTrackr</div>
 
-    <div class="container">
-      <h3>ADD TV SHOW</h3>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="add.html">Add</a></li>
+    </ul>
+  </div>
 
-      <label>Name</label>
-      <input type="text" placeholder="Enter TV show name" />
+  <div class="auth-links">
+    <a href="login.html">Login</a>
+    <a href="signup.html">Sign up</a>
+  </div>
+</header>
 
-      <button>Add</button>
-    </div>
-  </body>
+<div class="container">
+  <h3>ADD TV SHOW</h3>
+
+  <label>Name</label>
+  <input type="text" id="tvName" placeholder="Enter TV show name">
+
+
+  <p id="message"></p>
+
+  <div class="addbutton">
+    <button onclick="addShow()">Add</button>
+  </div>
+</div>
+
+<script src="js/add.js"></script>
+
+</body>
 </html>
