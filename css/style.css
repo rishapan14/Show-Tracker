@@ -59,14 +59,16 @@ background:#f0f0f0;
 
 .alphabet{
 text-align:center;
-padding:15px;
-background:#e8e8e8;
+padding: 10px;
+background:#f0f0f0;
 }
 
-.alphabet a{
+.alphabet button{
 margin:0 6px;
 text-decoration:none;
-color:#333;
+color:#131212;
+border: none;
+background-color:#f0f0f0;
 }
 
 
@@ -79,12 +81,13 @@ background:#e8e8e8;
 }
 
 .categories button{
-background:#757474;
+background:#8f8e8e;
 padding:4px 8px;
 margin:4px;
 font-size:12px;
 display:inline-block;
 border-radius:3px;
+border: none;
 }
 
 
@@ -174,13 +177,14 @@ input{
     margin-bottom:10px;
 }
 
-button{
+.addbutton button{
     background:#4a90e2;
     color:white;
     border:none;
     padding:8px 15px;
     cursor:pointer;
 }
+    
 
 button:hover{
     background:#357bd8;
