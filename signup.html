@@ -1,46 +1,56 @@
 <!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <title>Sign Up</title>
-    <link rel="stylesheet" href="/css/style.css" />
-  </head>
+<head>
+  <meta charset="UTF-8">
+  <title>Sign Up</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
 
-  <body>
-    <header class="topbar">
-    <div class="left-nav">
-        <div class="logo">ShowTrackr</div>
+<body>
 
-        <ul class="nav-links">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="add.html">Add</a></li>
-        </ul>
-    </div>
+<header class="topbar">
+  <div class="left-nav">
+    <div class="logo">ShowTrackr</div>
 
-    <div class="auth-links">
-        <a href="login.html">Login</a>
-        <a href="signup.html">Sign up</a>
-    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="add.html">Add</a></li>
+    </ul>
+  </div>
+
+  <div class="auth-links">
+    <a href="login.html">Login</a>
+    <a href="signup.html">Sign up</a>
+  </div>
 </header>
-    <div class="signup-box">
-      <h2>Sign up</h2>
-      <form>
 
-      <input type="text" placeholder="Name" />
-      <input type="email" placeholder="Email" />
-      <input type="password" placeholder="Password" />
+<div class="signup-box">
+  <h2>Sign up</h2>
 
-      <p class="terms">
-        By clicking on Sign up, you agree to
-        <a href="#">terms & conditions</a> and <a href="#">privacy policy</a>.
-      </p>
+  <form onsubmit="signupUser(event)">
 
-      <button class="signup-btn">Sign up</button>
+    <input type="text" id="name" placeholder="Name" required>
+    <input type="email" id="email" placeholder="Email" required>
+    <input type="password" id="password" placeholder="Password" required>
 
-      <p class="login-text">
-        Already have an account? <a href="#">Log in now</a>
-      </p>
-    </div>
-    </form>
-  </body>
+    <p id="message"></p>
+
+    <p class="terms">
+      By clicking on Sign up, you agree to
+      <a href="#">terms & conditions</a> and 
+      <a href="#">privacy policy</a>.
+    </p>
+
+    <button type="submit" class="signup-btn">Sign up</button>
+
+    <p class="login-text">
+      Already have an account? <a href="login.html">Log in now</a>
+    </p>
+
+  </form>
+</div>
+
+<script src="js/signup.js"></script>
+
+</body>
 </html>
